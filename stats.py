@@ -2,7 +2,7 @@ def clamp(value, low, high):
     if value < low:
         return low
     if value > high:
-        return value  # bug: should return `high`, not the raw value
+        return high  # bug: should return `high`, not the raw value
     return value
 
 
